@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/user/Desktop/Snake_Game_Final/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB @CMakeFiles/snake.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\snake.dir\\snake_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\user\\Desktop\\Snake_Game_Final\\build\\snake_autogen\\mocs_compilation.cpp",
+  "file": "C:/Users/user/Desktop/Snake_Game_Final/build/snake_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/snake.dir/snake_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/user/Desktop/Snake_Game_Final/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB @CMakeFiles/snake.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\snake.dir\\src\\main.cpp.obj -c C:\\Users\\user\\Desktop\\Snake_Game_Final\\src\\main.cpp",
+  "file": "C:/Users/user/Desktop/Snake_Game_Final/src/main.cpp",
+  "output": "CMakeFiles/snake.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/user/Desktop/Snake_Game_Final/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB @CMakeFiles/snake.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\snake.dir\\src\\snake.cpp.obj -c C:\\Users\\user\\Desktop\\Snake_Game_Final\\src\\snake.cpp",
+  "file": "C:/Users/user/Desktop/Snake_Game_Final/src/snake.cpp",
+  "output": "CMakeFiles/snake.dir/src/snake.cpp.obj"
+}
+]

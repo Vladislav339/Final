@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+47003b257eada314a64be9c0bfb22c21 CMakeFiles/snake_autogen
+41692c72319e8cba848f38abb5fa7879 snake_autogen/timestamp

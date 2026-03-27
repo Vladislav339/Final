@@ -1,0 +1,1 @@
+-IC:/Users/user/Desktop/Snake_Game_Final/build/snake_autogen/include -isystem C:/msys64/mingw64/include/QtWidgets -isystem C:/msys64/mingw64/include/QtGui -isystem C:/msys64/mingw64/include/QtCore -isystem "C:/msys64/mingw64/share/qt5/mkspecs/win32-g++"
